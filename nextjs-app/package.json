@@ -1,0 +1,15 @@
+{
+  "name": "transformstream-repro-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Minimum Next.js 15 App Router app for reproducing the Node 22 kState TransformStream regression.",
+  "scripts": {
+    "build": "next build",
+    "start": "node .next/standalone/server.js"
+  },
+  "dependencies": {
+    "next": "15.4.11",
+    "react": "19.1.5",
+    "react-dom": "19.1.5"
+  }
+}
